@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly | Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <a href="#" class="logo">Weatherly<span>.</span></a>
+            <p>YOUR PERSONAL WEATHER ASSISTANT</p>
+        </header>
+
+        <section class="hero">
+            <p class="tagline">LIVE WEATHER UPDATES</p>
+
+            <h1>Know your weather.<br>
+                Plan your day.
+            </h1>
+
+            <p class="description">
+                Get real-time weather information and a
+                five-day forecast for any city.
+            </p>
+        </section>
+
+        <!-- Search Form -->
+
+        <form id="searchForm" class="search-form">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name (e.g. Chennai)"
+                autocomplete="off"
+                maxlength="80"
+                aria-label="Search city"
+            >
+
+            <button type="submit" id="searchBtn">
+                Search
+            </button>
+
+        </form>
+
+        <!-- Status Messages -->
+
+        <div id="status" class="status" role="status"
+             aria-live="polite"></div>
+
+        <!-- Weather Results -->
+
+        <section id="weatherResults" hidden>
+
+            <!-- Current Weather -->
+
+            <article class="current-card">
+
+                <div class="current-top">
+                    <div>
+                        <p class="small-label">CURRENT WEATHER</p>
+                        <h2 id="cityName">City</h2>
+                        <p id="countryName" class="country"></p>
+                        <p id="currentDate" class="current-date"></p>
+                    </div>
+
+                    <div class="weather-symbol" id="currentIcon">☀</div>
+                </div>
+
+                <div class="temperature">
+                    <span id="currentTemp">--</span>
+                    <span>°C</span>
+                </div>
+
+                <h3 id="currentCondition">Clear</h3>
+
+                <div class="weather-details">
+                    <div class="detail-box">
+                        <span>Feels Like</span>
+                        <strong id="feelsLike">--°C</strong>
+                    </div>
+
+                    <div class="detail-box">
+                        <span>Humidity</span>
+                        <strong id="humidity">--%</strong>
+                    </div>
+
+                    <div class="detail-box">
+                        <span>Wind Speed</span>
+                        <strong id="windSpeed">-- km/h</strong>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Five Day Forecast -->
+
+            <section class="forecast-section">
+
+                <div class="forecast-heading">
+                    <div>
+                        <p class="small-label">WEATHER OUTLOOK</p>
+                        <h2>5-Day Forecast</h2>
+                    </div>
+                </div>
+
+                <div id="forecastContainer" class="forecast-grid">
+                </div>
+
+            </section>
+
+        </section>
+
+        <footer>
+            <p>Weather data powered by Open-Meteo</p>
+            <p>© 2026 Weatherly. Stay prepared, every day.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
