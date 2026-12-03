@@ -2,10 +2,6 @@ Weatherly – Live Weather Dashboard
 
 A modern, responsive weather dashboard built using **HTML5, CSS3, and Vanilla JavaScript**. Search for any city to view its current weather conditions and a five-day weather forecast using the free Open-Meteo API.
 
- Live Demo
-
-[View Live Weather Dashboard](https://netrapg18.github.io/weather-dashboard/)
-
 📌 Project Overview
 
 Weatherly provides real-time weather information through a simple and user-friendly interface. Users can search for cities worldwide and instantly view temperature, weather conditions, humidity, wind speed, and upcoming weather forecasts.
